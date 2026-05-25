@@ -1,0 +1,42 @@
+{
+  "name": "instagram-autoreply-skill",
+  "version": "1.0.0",
+  "description": "Reusable Codex/Claude-compatible skill for Instagram auto-comment replies triggered by keywords.",
+  "bin": {
+    "instagram-autoreply-skill": "install.js"
+  },
+  "scripts": {
+    "test": "python3 -m unittest discover -s tests -p 'test_*.py'",
+    "validate": "python3 skills/Instagram-AutoReply-Skill/scripts/validate_skill_structure.py",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "install.js",
+    "uninstall.js",
+    ".codex-plugin/plugin.json",
+    "skills/",
+    "tests/"
+  ],
+  "keywords": [
+    "codex",
+    "claude",
+    "agent-skills",
+    "instagram",
+    "auto-reply",
+    "comment-automation",
+    "social-media",
+    "keyword-trigger",
+    "ai-skill"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.29.7"
+  }
+}

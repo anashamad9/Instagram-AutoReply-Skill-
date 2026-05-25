@@ -1,0 +1,68 @@
+{
+  "account": "your_instagram_username",
+  "dry_run": true,
+  "limits": {
+    "max_replies_per_day": 150,
+    "max_replies_per_post": 30,
+    "max_replies_per_user_per_day": 2,
+    "min_delay_seconds": 2,
+    "max_delay_seconds": 8
+  },
+  "negative_signals": [
+    "scam",
+    "fake",
+    "fraud",
+    "terrible",
+    "worst",
+    "horrible",
+    "sue",
+    "report"
+  ],
+  "keywords": [
+    {
+      "trigger": "price",
+      "match_mode": "whole_word",
+      "case_sensitive": false,
+      "replies": [
+        "Hey {username}! Prices depend on what you need — DM us and we'll sort you out!",
+        "Hi {username}! Shoot us a DM for pricing — we have options for every budget.",
+        "Thanks for asking, {username}! Drop us a DM and we'll send full pricing details.",
+        "DM us {username} — we'll send over the price list right away!",
+        "Hey {username}, pricing info is in our DM — we'd love to chat!"
+      ]
+    },
+    {
+      "trigger": "link",
+      "match_mode": "whole_word",
+      "case_sensitive": false,
+      "replies": [
+        "The link is in our bio, {username}!",
+        "Check the link in bio, {username} — everything is there.",
+        "It's all in the bio link, {username}! Let us know if you have questions.",
+        "Tap the link in our bio, {username} — you'll find everything there."
+      ]
+    },
+    {
+      "trigger": "info",
+      "match_mode": "whole_word",
+      "case_sensitive": false,
+      "replies": [
+        "Hi {username}! DM us for all the details.",
+        "Hey {username}, send us a DM and we'll share everything!",
+        "Great question, {username}! Check our bio or DM us for more info.",
+        "Slide into our DMs, {username} — we have all the details ready for you!"
+      ]
+    },
+    {
+      "trigger": "order",
+      "match_mode": "whole_word",
+      "case_sensitive": false,
+      "replies": [
+        "Awesome, {username}! DM us to place your order.",
+        "Ready to help you, {username}! Send us a DM to get started.",
+        "Let's make it happen, {username}! DM us and we'll guide you through.",
+        "Hey {username}, DM us and we'll get your order sorted!"
+      ]
+    }
+  ]
+}

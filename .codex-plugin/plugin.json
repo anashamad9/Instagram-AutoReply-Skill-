@@ -1,0 +1,6 @@
+{
+  "name": "Instagram-AutoReply-Skill",
+  "version": "1.0.0",
+  "description": "Skill plugin for Instagram keyword-triggered auto-comment replies.",
+  "skills": "../skills/"
+}

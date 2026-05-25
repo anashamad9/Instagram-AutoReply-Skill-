@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /Users/anashamad/skill/atmet-skill -type f | head -50)",
+      "Read(//Users/anashamad/skill/atmet-skill/**)",
+      "Bash(python3 -m unittest discover -s tests -p 'test_*.py' -v)",
+      "Bash(node install.js validate)",
+      "Bash(python3 skills/Instagram-AutoReply-Skill/scripts/validate_skill_structure.py)"
+    ]
+  }
+}
